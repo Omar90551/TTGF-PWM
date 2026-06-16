@@ -1,0 +1,14 @@
+[tasks]
+proof mode_prove
+coverage mode_cover
+
+[options]
+mode_prove: mode prove
+mode_cover: mode cover
+
+[engines]
+smtbmc
+
+[script]
+read -formal /foss/designs/TTSky-PWM/src/pwm_counter.v
+prep -top pwm_counter
